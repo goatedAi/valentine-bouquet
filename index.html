@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For My Valentine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Happy Valentine's Day</p>
+      <h1 id="titleLine">To Chloe</h1>
+      <p id="revealLine" class="lead reveal">A bouquet made just for you.</p>
+    </header>
+
+    <section class="preview">
+      <div class="stage">
+        <div class="bokehLayer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="sparkleLayer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="petalLayer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <svg id="bouquetSvg" viewBox="0 0 760 560" role="img" aria-label="Valentine flower bouquet"></svg>
+
+        <button id="letterLaunch" class="letterLaunch" type="button" aria-label="Open love letter">
+          <span class="envelopeVisual" aria-hidden="true"></span>
+          <span class="letterLaunchText">Open Letter</span>
+        </button>
+
+        <div id="letterModal" class="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+          <article class="letterCard">
+            <h3 id="letterTitle">A Letter For You</h3>
+            <p id="letterMessage" class="letterMessage"></p>
+            <button id="letterCloseBtn" class="letterCloseBtn" type="button">Close Letter</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="messageDock" class="messageDock" type="button" aria-label="Open saved letter">Message</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
